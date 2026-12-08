@@ -1,0 +1,8 @@
+[project]
+name = "sec19-circuit-breaker-budget"
+version = "0.1.0"
+description = "Multi-objective task: breaker decisions against serialized threshold table"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
